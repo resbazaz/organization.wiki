@@ -1,1 +1,1 @@
-Welcome to the organization wiki!
+[TImeline](https://github.com/resbazaz/organization/wiki/Proposed-Timeline-for-creating-governance-document)
