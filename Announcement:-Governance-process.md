@@ -27,6 +27,7 @@ If you have any questions or need help navigating the GitHub project, please don
 Julian, Heidi, Alex, & Val
 
 **Link Lot :parking:**
-Open Collective - https://opencollective.com/collectives
-ResBaz "Organization" GitHub Repo - https://github.com/resbazaz/organization
-`Steering-Committee.md` - https://github.com/resbazaz/organization/blob/main/STEERING-COMMITTEE.md
+
+Open Collective - https://opencollective.com/collectives  
+ResBaz "Organization" GitHub Repo - https://github.com/resbazaz/organization  
+`Steering-Committee.md` - https://github.com/resbazaz/organization/blob/main/STEERING-COMMITTEE.md  
